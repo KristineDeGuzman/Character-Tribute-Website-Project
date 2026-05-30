@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senku Ishigami | Kingdom of Science</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Dr. STONE</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#biography">Biography</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#facts">Facts</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button id="musicBtn" title="Toggle Music">🎵</button>
+                <button id="darkModeBtn" title="Toggle Theme">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="drstonebgm.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- ================================
+         Hero Section — Homepage
+         Character name, image, intro
+         ================================ -->
+    <section id="home" class="hero reveal">
+
+        <div class="hero-text">
+            <p class="science-text">10 BILLION PERCENT</p>
+
+            <h2>SENKU <br> ISHIGAMI</h2>
+
+            <h3 class="typing-text"></h3>
+
+            <p class="hero-description">
+                Senku Ishigami is the main protagonist of Dr. Stone. He is a scientific genius who aims to rebuild civilization using the power of science after humanity was mysteriously turned into stone for thousands of years.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#biography" class="main-btn">Explore Science</a>
+                <a href="#gallery" class="glass-btn">View Gallery</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle"></div>
+            <img src="SenkuIshigami.jpg" alt="Senku Ishigami">
+        </div>
+
+    </section>
+
+    <!-- ================================
+         Biography Section
+         Background, personality, achievements
+         ================================ -->
+    <section id="biography" class="biography reveal">
+
+        <div class="section-header">
+            <p class="mini-title">PROFILE</p>
+            <h2>Kingdom of Science</h2>
+        </div>
+
+        <div class="bio-container">
+
+            <div class="bio-card">
+                <span>🧪</span>
+                <h3>Background</h3>
+                <p>Childhood - 
+                Senku's birthday is January 4th, a child prodigy with an incredible passion for science. Even at a young age,
+                he spent most of his time studying experiments, inventions, and scientific theories. Unlike other
+                children, Senku was more interested in chemistry, rockets, and technology than normal hobbies.
+                Before humanity turned into stone, Senku was already known for his intelligence and scientific talent.
+                When the mysterious petrification happened, Senku stayed conscious for 3,700 years by continuously counting
+                every second in his mind until he finally broke free from the stone.</p>
+            </div>
+
+            <div class="bio-card">
+                <span>⚡</span>
+                <h3>Personality</h3>
+                <p>Senku is highly intelligent, logical, calm, and confident. He rarely panics and always relies on science to
+                solve problems. Despite acting sarcastic or cold at times, he deeply cares about humanity and his friends.
+                He dislikes violence and prefers solving conflicts with intelligence rather than strength. Senku is also extremely
+                determined and never gives up, even when situations seem impossible.</p>
+            </div>
+
+            <div class="bio-card">
+                <span>🚀</span>
+                <h3>Achievements</h3>
+                <p>Revived humanity using revival fluid, created the Kingdom of Science, rebuilt electricity in the Stone World,
+                invented medicine to save lives, created phones and communication devices, built vehicles, engines, and modern
+                tools, defeated stronger enemies using science, worked toward reaching space again, united different villages and
+                groups, and helped restore civilization from zero.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================
+         Gallery Section
+         3 images + embedded YouTube video
+         ================================ -->
+    <section id="gallery" class="gallery reveal">
+
+        <div class="section-header">
+            <p class="mini-title">MEDIA</p>
+            <h2>Science Gallery</h2>
+        </div>
+        <div class="gallery-container">
+
+            <div class="gallery-card">
+                <img src="senku1.jpg" alt="Senku 1">
+            </div>
+
+            <div class="gallery-card">
+                <img src="senku2.jpg" alt="Senku 2">
+            </div>
+
+            <div class="gallery-card">
+                <img src="senku3.jpg" alt="Senku 3">
+            </div>
+
+        </div>
+
+        <!-- Video -->
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/HA671P2DGUM"
+                title="Dr Stone"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </section>
+
+    <!-- ================================
+         Facts Section
+         Fun facts about Senku Ishigami
+         ================================ -->
+    <section id="facts" class="facts reveal">
+
+        <div class="section-header">
+            <p class="mini-title">FUN FACTS</p>
+            <h2>Scientific Genius</h2>
+        </div>
+
+        <div class="facts-container">
+
+            <div class="fact-card">
+                <h3>🧠 Facts    </h3>
+                <p>IQ Level Senku’s exact IQ was  around 180–220+ because of his genius-level scientific knowledge and
+                calculations. Senku remained conscious for 3,700 years while petrified, continuously counting seconds
+                to maintain his awareness until revival.</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>💡 Famous Lines/Quotes</h3>
+                <p>"Get excited."</p>
+                <p>“This is exhilarating!”</p>
+                <p>“Ten billion percent!”</p>
+                <p>“We’re going to save humanity with the power of science.”</p>
+                <p>“Let’s solve this scientifically.”</p>
+                <p>“I’ll resurrect civilization with science.”</p>
+                <p>“Everything is possible with science.”</p>
+
+            </div>
+
+            <div class="fact-card">
+                <h3>🔬 Main Goal</h3>
+                <p>Senku’s main goal is to restore all of humanity from petrification and rebuild modern civilization from
+                scratch using science. Along the way, he also seeks to uncover the truth behind the mysterious petrification 
+                that turned humanity into stone 3,700 years ago.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================
+         Footer
+         ================================ -->
+    <footer>
+        <p>Created by Kristine | Senku Ishigami Tribute Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
